@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#181912">
+<title>TYPECAST · The living letterpress</title>
+<style>/*STYLE*/</style>
+</head><body>
+<svg aria-hidden="true" width="0" height="0" style="position:absolute"><defs>
+<symbol id="i-brand" viewBox="0 0 40 42">
+<path fill="currentColor" d="M20 0 34 4 40 12 40 30 34 38 20 42 6 38 0 30 0 12 6 4Z"/>
+<path fill="none" stroke="#281f17" stroke-width="1.2" d="M20 3 32 6 37 13 37 29 32 36 20 39 8 36 3 29 3 13 8 6Z"/>
+<path fill="#281f17" d="M8 10H32L33 19H31Q29 12 24 12H23V27Q23 29 27 29V31H13V29Q17 29 17 27V12H16Q11 12 9 19H7Z"/>
+<path stroke="#281f17" stroke-width="1" d="M10 22v5m-2.5-2.5h5M30 22v5m-2.5-2.5h5M20 33v3m-1.5-1.5h3"/>
+</symbol>
+<symbol id="i-undo" viewBox="0 0 24 24"><path d="M9 5 3 11l6 6M4 11h10c5 0 7 3 7 8"/></symbol>
+<symbol id="i-redo" viewBox="0 0 24 24"><path d="m15 5 6 6-6 6M20 11H10c-5 0-7 3-7 8"/></symbol>
+<symbol id="i-sound" viewBox="0 0 24 24"><path d="M3 9h4l5-5v16l-5-5H3zM16 8q4 4 0 8m3-11q7 7 0 14"/></symbol>
+<symbol id="i-mute" viewBox="0 0 24 24"><path d="M3 9h4l5-5v16l-5-5H3zM16 9l6 6m-6 0 6-6"/></symbol>
+<symbol id="i-expand" viewBox="0 0 24 24"><path d="M4 9V4h5m6 0h5v5m0 6v5h-5M9 20H4v-5"/></symbol>
+<symbol id="i-collapse" viewBox="0 0 24 24"><path d="M9 4v5H4m16 0h-5V4m0 16v-5h5M4 15h5v5"/></symbol>
+<symbol id="i-help" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M9.3 9a2.7 2.7 0 1 1 4.35 2.11Q12 12.3 12 14m0 3v.1"/></symbol>
+<symbol id="i-wire" viewBox="0 0 24 24"><path d="m12 2 9 5v10l-9 5-9-5V7Zm-9 5 9 5 9-5M12 12v10M7.5 4.5l9 5v10M7.5 19.5v-10l9-5"/></symbol>
+<symbol id="i-play" viewBox="0 0 24 24"><path d="m6 3 14 9-14 9Z" fill="currentColor" stroke="none"/></symbol>
+<symbol id="i-next" viewBox="0 0 24 24"><path d="m4 4 11 8-11 8Z" fill="currentColor" stroke="none"/><path d="M19 5v14" stroke-width="2.4"/></symbol>
+<symbol id="i-pause" viewBox="0 0 24 24"><path d="M7 5v14M17 5v14" stroke-width="4"/></symbol>
+<symbol id="i-export" viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 15v5h16v-5"/></symbol>
+<symbol id="i-replay" viewBox="0 0 24 24"><path d="M4 10a8.5 8.5 0 1 1 1 7M4 4v6h6"/></symbol>
+<symbol id="i-back" viewBox="0 0 24 24"><path d="M21 12H3m7 7-7-7 7-7"/></symbol>
+<symbol id="i-align" viewBox="0 0 24 24"><path d="M1 12h22M12 1v22"/><circle cx="12" cy="12" r="8"/></symbol>
+<symbol id="i-camera" viewBox="0 0 24 24"><path d="M2 7h5l2-3h6l2 3h5v13H2Z"/><circle cx="12" cy="13" r="4"/></symbol>
+<symbol id="i-tune" viewBox="0 0 24 24"><path d="M3 7h3m4 0h11M3 17h11m4 0h3"/><circle cx="8" cy="7" r="2"/><circle cx="16" cy="17" r="2"/></symbol>
+<symbol id="i-plus" viewBox="0 0 24 24"><path d="M5 12h14M12 5v14"/></symbol>
+<symbol id="i-minus" viewBox="0 0 24 24"><path d="M5 12h14"/></symbol>
+<symbol id="i-x" viewBox="0 0 24 24"><path d="M5 5l14 14M5 19 19 5"/></symbol>
+<symbol id="i-check" viewBox="0 0 24 24"><path d="m4 13 5 5L20 6" stroke-width="2.4"/></symbol>
+<symbol id="i-down" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></symbol>
+<symbol id="i-orbit" viewBox="0 0 24 24"><path d="M17 7q5 2 5 5c0 3-5 5-10 5S2 15 2 12q0-3 5-5m11 7-1 3 3 1"/><ellipse cx="12" cy="12" rx="4" ry="10"/></symbol>
+<symbol id="i-press" viewBox="0 0 24 24"><path d="M4 4h16v3H4Zm1 5v10m14-10v10M3 20h18M12 8v5m-4 0h8v2H8zm0 5h8"/></symbol>
+<symbol id="i-zoom" viewBox="0 0 24 24"><circle cx="10" cy="10" r="7"/><path d="m16 16 5 5M10 7v6m-3-3h6"/></symbol>
+</defs></svg>
+<div id="app">
+  <section id="workbench" aria-label="3D letterpress">
+    <main id="stage" tabindex="0" aria-label="Mechanical press. Drag to orbit and scroll or pinch to zoom."></main>
+    <div id="shades" aria-hidden="true"></div>
+    <header>
+      <h1><svg class="brand"><use href="#i-brand"/></svg><span>TYPECAST<small>THE LIVING LETTERPRESS</small></span></h1>
+      <nav aria-label="View controls">
+        <button id="blueprint" class="tool word" aria-pressed="false" title="Inspect the mechanism (B)" aria-label="Mechanism"><svg><use href="#i-wire"/></svg><span>Mechanism</span></button>
+        <button id="sound" class="tool" aria-pressed="true" aria-label="Mute sound" title="Mute sound (M)"><svg><use href="#i-sound"/></svg></button>
+        <button id="help" class="tool" aria-label="Instructions" title="How it works (?)"><svg><use href="#i-help"/></svg></button>
+        <button id="hide" class="tool" aria-label="Hide controls" title="Cinema view (H)"><svg><use href="#i-expand"/></svg></button>
+      </nav>
+    </header>
+    <div id="status" role="status" hidden><span class="indicator"></span><span id="statusText">Ready</span></div>
+    <div id="blueLabels" hidden></div>
+    <div id="transport">
+      <div id="railTop">
+        <div class="controls">
+          <button id="home" title="Return to the start" aria-label="Return to start"><svg><use href="#i-replay"/></svg></button>
+          <button id="play" title="Play or pause (Space)" aria-label="Play"><svg><use href="#i-play"/></svg></button>
+          <button id="step" title="Complete the current step (N)" aria-label="Next step"><svg><use href="#i-next"/></svg></button>
+          <button id="rate" title="Change playback speed" aria-label="Change playback speed">1×</button>
+        </div>
+        <div id="readout"><span id="phase">Ready to set</span><span id="amount"></span></div>
+        <div class="controls views">
+          <button id="resetView" aria-label="Reset camera" title="Reset camera (R)" hidden><svg><use href="#i-orbit"/></svg></button>
+          <div class="selectBox"><svg><use href="#i-camera"/></svg><select id="camera" aria-label="Camera">
+            <option value="auto">Follow</option><option value="wide">Whole press</option><option value="bed">Type bed</option><option value="detail">Drive train</option>
+          </select><svg class="chev"><use href="#i-down"/></svg></div>
+        </div>
+      </div>
+      <div id="rail"><div class="track"><div id="elapsed"></div><div id="markers"></div></div><input type="range" aria-label="Press cycle" min="0" max="1" step="any" value="0" id="time"></div>
+      <div id="stages"></div>
+    </div>
+    <div id="loading"><span class="loadMark">T</span><span id="loadNote">Preparing the press</span></div>
+    <button id="show" class="tool" aria-label="Show controls" title="Show controls (H)" hidden><svg><use href="#i-collapse"/></svg></button>
+    <button id="inspectPrint" class="tool word" hidden><svg><use href="#i-zoom"/></svg>Inspect proof</button>
+    <div id="toast" role="status" hidden></div>
+  </section>
+  <aside id="ticket" aria-label="Job ticket">
+    <div id="options">
+      <div class="jobline"><svg><use href="#i-align"/></svg><span>JOB TICKET</span><span class="rule"></span><span>6 × 4 IN</span><svg><use href="#i-align"/></svg></div>
+      <section class="field message">
+        <div class="row"><label for="message">Message</label><div class="actions">
+          <button id="undo" title="Undo (Ctrl / Cmd + Z)" aria-label="Undo" disabled><svg><use href="#i-undo"/></svg></button>
+          <button id="redo" title="Redo (Ctrl / Cmd + Shift + Z)" aria-label="Redo" disabled><svg><use href="#i-redo"/></svg></button>
+        </div></div>
+        <textarea id="message" rows="2" autocapitalize="characters" autocomplete="off" autocorrect="off" spellcheck="false" placeholder="YOUR MESSAGE" aria-describedby="limit">WILD TYPE</textarea>
+        <div class="row legend" id="limit"><span>2 lines · 14 characters each</span><span id="count">9 / 14</span></div>
+      </section>
+      <section class="field">
+        <div class="row"><h2 id="typeLabel">Typeface</h2>
+          <div class="actions spacing" title="Letter spacing"><button id="tight" aria-label="Tighter letter spacing"><svg><use href="#i-minus"/></svg></button><span id="tracking">A A</span><button id="loose" aria-label="Wider letter spacing"><svg><use href="#i-plus"/></svg></button></div></div>
+        <div id="faces" class="trio" role="group" aria-labelledby="typeLabel">
+          <button data-face="0">ANTON</button><button data-face="1">Bodoni</button><button data-face="2">Bevan</button>
+        </div>
+      </section>
+      <section class="field">
+        <div class="row"><h2 id="layoutLabel">Layout</h2><button class="link" id="preview"><svg><use href="#i-zoom"/></svg> Preview</button></div>
+        <div id="layouts" class="trio" role="group" aria-labelledby="layoutLabel">
+          <button data-layout="0"><canvas></canvas>Alpine</button>
+          <button data-layout="1"><canvas></canvas>Deco</button>
+          <button data-layout="2"><canvas></canvas>Type only</button>
+        </div>
+      </section>
+      <section class="field tint">
+        <div class="row"><h2>Ink</h2><button id="duo" role="switch" aria-checked="true"><i></i>Second pass</button></div>
+        <div class="palette" id="primary" role="group" aria-label="First ink"></div>
+        <div class="palette" id="second" role="group" aria-label="Second ink"></div>
+        <div id="regrow"><span id="inkNames"></span><button class="link" id="align"><svg><use href="#i-align"/></svg>Register</button></div>
+      </section>
+      <section class="field settings">
+        <div class="row"><label for="stock">Stock</label><div class="selectBox"><select id="stock" aria-label="Paper stock"><option value="0">Cotton</option><option value="1">Porcelain</option><option value="2">Kraft</option></select><svg class="chev"><use href="#i-down"/></svg></div></div>
+        <div class="row"><label for="pressure">Pressure</label><input type="range" min="10" max="100" value="67" id="pressure"><output id="pressureVal" for="pressure">67</output></div>
+      </section>
+    </div>
+    <div id="mechanism" hidden>
+      <div class="jobline"><svg><use href="#i-align"/></svg>MECHANISM<span class="rule"></span>01 / 04</div>
+      <h2>Inside the press</h2>
+      <p>Follow the moving parts. Drag the machine to orbit, or scrub the cycle below it.</p>
+      <div id="parts">
+        <button data-part="0"><b>01</b> Sort carrier</button>
+        <button data-part="1"><b>02</b> Ink roller</button>
+        <button data-part="2"><b>03</b> Four-bar linkage</button>
+        <button data-part="3"><b>04</b> Platen & transfer</button>
+      </div>
+      <p id="partDesc"></p>
+      <pre id="source"></pre>
+      <div id="telemetry"></div>
+      <button id="saveMachine" class="link"><svg><use href="#i-camera"/></svg> Save mechanism PNG</button>
+      <button id="return" class="link"><svg><use href="#i-back"/></svg> Back to job ticket</button>
+    </div>
+    <div id="submit">
+      <button id="jump" aria-label="Show inks, stock and pressure"><svg><use href="#i-tune"/></svg><span>Inks</span></button>
+      <button id="run"><svg><use href="#i-press"/></svg><span>Run press</span></button>
+      <button id="next" aria-label="Advance one stage" title="Advance one stage"><svg><use href="#i-next"/></svg><span>Step</span></button>
+    </div>
+  </aside>
+</div>
+<dialog id="dialog">
+  <div class="dialogHead"><div><small id="eyebrow">TYPECAST</small><h2 id="dialogTitle"></h2></div><button id="close" aria-label="Close"><svg><use href="#i-x"/></svg></button></div>
+  <div id="manual" hidden>
+    <ol>
+      <li><strong>Compose.</strong> Type up to 14 characters on each of two lines. The case supports A–Z, numbers, spaces and <code>&amp; ! ? . , ' - + : / ♥ ★</code>.</li>
+      <li><strong>Fix a mistake.</strong> Tap a metal sort to select its letter in your message. Tap the upper pickup head to set one block, or use Undo to restore a previous job.</li>
+      <li><strong>Set, ink and pull.</strong> Run the whole cycle, or use Step to stop after each movement. Drag the roller along the rails during inking. Turn the red wheel clockwise during a pull.</li>
+      <li><strong>Register.</strong> A second pass adds another ink to the same sheet. Move the second plate in Register. The Type only layout uses it as an offset shadow.</li>
+      <li><strong>Inspect.</strong> Drag to orbit, pinch or scroll to zoom, and drag the timeline in either direction. Mechanism shows the geometry and live linkage values.</li>
+      <li><strong>Keep a print.</strong> After the sheet lifts, save a 3,600 × 2,400 PNG. Changing the job reloads the rack. Undo and redo restore earlier settings.</li>
+    </ol>
+    <dl><dt>Space</dt><dd>Run or pause</dd><dt>N</dt><dd>Next step</dd><dt>B</dt><dd>Mechanism</dd><dt>R</dt><dd>Reset camera</dd><dt>H</dt><dd>Cinema view</dd><dt>M</dt><dd>Sound</dd></dl>
+    <div class="row"><label for="quality">Render quality</label><div class="selectBox"><select id="quality"><option value="auto">Automatic</option><option value="light">Light</option><option value="normal">Native</option><option value="fine">Fine</option></select><svg class="chev"><use href="#i-down"/></svg></div></div>
+    <p class="fine">An original, imaginary press. No camera, microphone or network required.</p>
+  </div>
+  <div id="plan" hidden>
+    <div id="sheet"><canvas id="previewImg"></canvas></div>
+    <p class="fine" id="previewInfo"></p>
+    <div id="registerControls">
+      <div class="offset"><label for="dx">Horizontal</label><input type="range" id="dx" min="-2.5" max="2.5" step=".1" value="0"><output for="dx" id="xVal"></output></div>
+      <div class="offset"><label for="dy">Vertical</label><input type="range" id="dy" min="-2.5" max="2.5" step=".1" value="0"><output for="dy" id="yVal"></output></div>
+      <button id="zero" class="link"><svg><use href="#i-align"/></svg> Center register</button>
+    </div>
+    <div class="dialogActions"><button id="cancel">Cancel</button><button id="apply">Apply</button></div>
+  </div>
+</dialog>
+<template id="notices">/*NOTICES*/</template>
+<script>/*SCRIPT*/</script>
+</body></html>

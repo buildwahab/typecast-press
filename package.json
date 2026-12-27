@@ -1,0 +1,31 @@
+{
+  "name": "typecast-press",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node tools/build.mjs",
+    "typecheck": "tsc --noEmit",
+    "pretest": "npm run typecheck && npm run build",
+    "test": "node tests/offline.mjs && node tests/mechanics.mjs && node tests/contact.mjs && node tests/printing.mjs && node tests/gestures.mjs && node tests/touch.mjs && node tests/acceptance.mjs",
+    "test:browser": "node tests/acceptance.mjs",
+    "screens": "node tools/screens.mjs",
+    "record": "node tools/record.mjs",
+    "verify:recording": "node tools/verify-capture.mjs"
+  },
+  "dependencies": {
+    "three": "0.180.0"
+  },
+  "devDependencies": {
+    "@fontsource/anton": "^5.0.0",
+    "@fontsource/bevan": "^5.0.0",
+    "@fontsource/bodoni-moda": "^5.0.0",
+    "@fontsource/dm-sans": "^5.0.0",
+    "@fontsource/ibm-plex-mono": "5.2.6",
+    "@sparticuz/chromium": "^141.0.0",
+    "@types/three": "0.180.0",
+    "esbuild": "0.25.11",
+    "playwright-core": "1.56.1",
+    "typescript": "5.9.3"
+  }
+}

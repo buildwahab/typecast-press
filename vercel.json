@@ -1,0 +1,6 @@
+{
+  "framework": null,
+  "installCommand": "",
+  "buildCommand": "node assemble.mjs",
+  "outputDirectory": "public"
+}
